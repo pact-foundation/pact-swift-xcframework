@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "PactSwiftMockServer",
             url: "https://github.com/pact-foundation/pact-swift-xcframework/releases/download/v0.5.12/PactSwiftMockServer-v0.5.12.zip",
-            checksum: "45d9f593ed8d73edaaebc9a5ab75da9345390c3d57869530f262c1a0537be09e"
+            checksum: "a83e665cabe0f2a179aff235efb9a1843c1353886b079dc11cb4ead7bd58f34f"
         ),
     ]
 )
